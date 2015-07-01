@@ -1,5 +1,3 @@
-## Introduction
-
 Configuration file uses JSON to store the values.
 
 Default configuration file in this repo (sample.config.json) looks like this:
