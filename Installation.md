@@ -28,4 +28,4 @@ Run the bot:
 node index.js
 ```
 
-Follow to on-screen instructions. You will most likely have to enter the SteamGuard auth code if you are logging in for the first time. Vapor will automatically save the sentry file which will be used the next time you log in.
+Follow the on-screen instructions. You will most likely have to enter the SteamGuard auth code if you are logging in for the first time. Vapor will automatically save the sentry file which will be used the next time you log in.
