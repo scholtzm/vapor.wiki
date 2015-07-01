@@ -3,5 +3,6 @@
 **This wiki contains information regarding:**
 - Installation
 - Configuration
-- API
 - Plugins
+- API
+- Events
