@@ -9,4 +9,4 @@ Feel free to add your own.
 Name | Repository | Description
 ---- | ---------- | -----------
 vapor-friendslist | [scholtzm/vapor-friendslist](https://github.com/scholtzm/vapor-friendslist) | Automatically manages bot's Steam friends list using a simple queue system.
-vapor-storehouse | [scholtzm/vapor-storehouse](https://github.com/scholtzm/vapor-storehouse) | Automatically accepts any trade offer coming from admin.
+vapor-storehouse | [scholtzm/vapor-storehouse](https://github.com/scholtzm/vapor-storehouse) | Automatically accepts any trade offer coming from an admin.
