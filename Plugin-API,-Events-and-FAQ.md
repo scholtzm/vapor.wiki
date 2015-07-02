@@ -8,7 +8,7 @@ There are two types of plugins:
 
 *Built-in plugins* are part of this repo, they are universal, very short and provide only very simple functionality - something that doesn't necessarily need to be external.
 
-The list of built-in plugins including their descriptions can be found [here - BUILT-IN-PLUGINS.md](../../blob/master/docs/BUILT-IN-PLUGINS.md).
+The list of built-in plugins including their descriptions can be found in [docs/BUILT-IN-PLUGINS.md](../../blob/master/docs/BUILT-IN-PLUGINS.md).
 
 *External plugins* provide advanced functionality - friends list management, trade offer management, website interaction. These may or may not be specific to your own needs but they are certainly large enough to be separate from this repo.
 
