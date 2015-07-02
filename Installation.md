@@ -20,7 +20,7 @@ cd vapor
 npm install
 ```
 
-Now rename the "sample.config.json" file to "config.json" and edit the values according to Configuration guide in this wiki.
+Make a copy of "sample.config.json" and rename it to "config.json". Edit the values according to [Configuration guide](../Configuration) in this wiki.
 
 Run the bot:
 
