@@ -68,3 +68,7 @@ E.g. If you want to make a wrapper for, let's say third party API, make it a reg
 #### Are there any plugin name conventions?
 
 Ideally, all publically released Vapor plugins should be prefixed with "vapor-" to make it clear that this is indeed a Vapor plugin.
+
+#### Should I write a built-in plugin or external plugin?
+
+You should always write an external plugin. Vapor is meant to be a project which you don't (have to) modify and which is easily updated by running `git pull`. If you have an idea for very simple built-in plugin, open an issue in this repo or make a pull request.
