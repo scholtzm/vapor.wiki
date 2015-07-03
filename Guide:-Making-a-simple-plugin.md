@@ -144,13 +144,13 @@ Now, let's add a function which will process the chat message:
 
 ```js
 function containsSwearWord(text, wordList) {
-  for (var i = 0; i < wordList.length; i++) {
-    if(text.indexOf(wordList[i]) > -1) {
-      return true;
+    for (var i = 0; i < wordList.length; i++) {
+        if(text.indexOf(wordList[i]) > -1) {
+            return true;
+        }
     }
-  }
 
-  return false;
+    return false;
 }
 
 module.exports = function(VaporAPI) {
@@ -170,20 +170,20 @@ module.exports = function(VaporAPI) {
         },
         function(user, message, type) {
             if(type === Steam.EChatEntryType.ChatMsg) {
-              if(utils.isAdmin(user)) {
-                return;
-              }
-
-              if(containsSwearWord(message, words)) {
-                if(action == "warning") {
-                  client.sendMessage(user, "Please, do not use swear words.");
-                } else if(action == "kick") {
-                  client.removeFriend(user);
-                  log.warn("User with SteamID " + user + " was removed for swearing!");
-                } else {
-                  log.error("Unknown action: " + action);
+                if(utils.isAdmin(user)) {
+                    return;
                 }
-              }
+
+                if(containsSwearWord(message, words)) {
+                    if(action == "warning") {
+                        client.sendMessage(user, "Please, do not use swear words.");
+                    } else if(action == "kick") {
+                        client.removeFriend(user);
+                        log.warn("User with SteamID " + user + " was removed for swearing!");
+                    } else {
+                        log.error("Unknown action: " + action);
+                    }
+                }
 
             }
         }
