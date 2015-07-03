@@ -136,13 +136,14 @@ module.exports = function(VaporAPI) {
 At this point, the code should be fairly self-explanatory.
 
 There are 3 new method calls:
-- `getConfig()` - returns plugins config object
+- `getConfig()` - returns plugin's config object
 - `getLogger()` - returns Vapor logger
 - `getUtils()` - returns instance of Utils class
 
 Now, let's add a function which will process the chat message:
 
 ```js
+// This function is new
 function containsSwearWord(text, wordList) {
     for (var i = 0; i < wordList.length; i++) {
         if(text.indexOf(wordList[i]) > -1) {
@@ -170,6 +171,8 @@ module.exports = function(VaporAPI) {
         },
         function(user, message, type) {
             if(type === Steam.EChatEntryType.ChatMsg) {
+
+                // New code starts here
                 if(utils.isAdmin(user)) {
                     return;
                 }
@@ -184,6 +187,7 @@ module.exports = function(VaporAPI) {
                         log.error("Unknown action: " + action);
                     }
                 }
+                // New code ends here
 
             }
         }
