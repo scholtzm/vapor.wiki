@@ -2,6 +2,8 @@ Vapor runs on all 3 main platforms - Windows, OSX and Linux.
 
 The installation instructions below are for slightly advanced users.
 
+If you are having trouble running `npm install`, you might have to run it as `sudo npm install`.
+
 ## Prerequisities
 
 You'll need to install:
