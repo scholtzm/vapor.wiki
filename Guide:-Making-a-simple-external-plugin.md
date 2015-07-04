@@ -1,4 +1,4 @@
-This guide consists of 2 parts. First part shows simple code example - Hello World. Second part explains, how to make a simple plugin which will punish any user using swear words in chat.
+This guide consists of 2 parts. First part shows simple code example - Hello World. Second part explains, how to make a simple external plugin which will punish any user using swear words in chat.
 
 ## Part 1: Hello World!
 
