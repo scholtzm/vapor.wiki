@@ -1,6 +1,6 @@
 Vapor runs on all 3 main platforms - Windows, OSX and Linux.
 
-The installation instructions below are for slightly advanced users. TL;DR version for power users is at the bottom.
+The installation instructions below are for slightly advanced users. [TL;DR version for power users](#tldr-version-for-power-users) is at the bottom.
 
 If you are having trouble running `npm install`, you might have to run it as `sudo npm install`.
 
