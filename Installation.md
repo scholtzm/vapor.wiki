@@ -1,22 +1,29 @@
 Vapor runs on all 3 main platforms - Windows, OSX and Linux.
 
-The installation instructions below are for power users.
+The installation instructions below are for slightly advanced users.
 
 ## Prerequisities
 
 You'll need to install:
-- git
-- node.js + npm
+- node.js v0.12 or higher
+- npm
 
-OSX users can use Homebrew, Linux users should use their favourite package manager.
+Installation package available @ [nodejs.org](https://nodejs.org/download/) contains both.
+Alternatively, OSX users can use Homebrew, Linux users should use their favourite package manager.
 
 ## Installation
 
-Open command line/terminal and type the following commands:
+If you have git installed, open command line/terminal and type the following commands:
 
 ```sh
 git clone https://github.com/scholtzm/vapor.git
 cd vapor
+npm install
+```
+
+Alternatively, you can download this [ZIP file](https://github.com/scholtzm/vapor/archive/master.zip). Next, unpack this file, open command line/terminal in this folder and run:
+
+```sh
 npm install
 ```
 
