@@ -1,7 +1,7 @@
 ## Welcome to the Vapor wiki!
 
 **General:**
-- [Installation](../Installation)
+- [Installation](Installation)
 - [Configruation](../Configuration)
 - [Advanced usage](../Advanced-usage)
 
@@ -15,4 +15,4 @@
 
 **Quick links:**
 - [Vapor API Cheat Sheet](../../blob/master/docs/API.md)
-- [List of built-in plugins](../../blob/master/docs/BUILT-IN-PLUGINS.md)
+- [List of built-in plugins](../blob/master/docs/BUILT-IN-PLUGINS.md)
