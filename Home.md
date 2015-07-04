@@ -10,7 +10,7 @@
 - [List of plugins](List-of-plugins)
 
 **Guides:**
-- [Making a simple external plugin](Guide:-Making-a-simple-external-plugin)
+- [Making a simple external plugin](../Guide:-Making-a-simple-external-plugin)
 - [Setting up storage bot from scratch](Guide:-Setting-up-storage-bot-from-scratch)
 
 **Quick links:**
