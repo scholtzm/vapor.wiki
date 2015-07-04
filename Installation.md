@@ -9,6 +9,7 @@ You'll need to install:
 - npm
 
 Installation package available @ [nodejs.org](https://nodejs.org/download/) contains both.
+
 Alternatively, OSX users can use Homebrew, Linux users should use their favourite package manager.
 
 ## Installation
