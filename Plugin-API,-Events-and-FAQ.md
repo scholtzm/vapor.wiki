@@ -26,7 +26,7 @@ For more information regarding node-steam and node-steam-groups, you should read
 
 Vapor provides simple API for plugins. This API gives you access to active Steam client and Steam enums as well as let's you emit custom events or register handlers for other events.
 
-Latest API docs can be found in the [docs/API.md](../../blob/master/docs/API.md) file which is included in this repo.
+Latest API docs can be found in the [docs/API.md](../blob/master/docs/API.md) file which is included in this repo.
 
 ## Events
 
