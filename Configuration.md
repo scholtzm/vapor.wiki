@@ -36,7 +36,8 @@ fileLevel | `string` | Logging level of file | `debug`, `info`, `warn`, `error`
 plugins | `Object` | Plugins to be loaded | *
 
 **Notes:**
-[1] Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46). Vapor is fairly flexible when dealing with this value, therefore it's not case sensitive nor does it have to be complete, e.g. "trade" is translated to "Looking to Trade". The value shouldn't contain any spaces though.
+
+1. Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46). Vapor is fairly flexible when dealing with this value, therefore it's not case sensitive nor does it have to be complete, e.g. "trade" is translated to "Looking to Trade". The value shouldn't contain any spaces though.
 
 ## Example
 
@@ -47,6 +48,7 @@ An average configuration file could look like this:
   "username": "MyUsername",
   "password": "MyPassword",
   "displayName": "Vapor Bot",
+  "state": "lookingtotrade",
   "admins": [ "76561197960435530", "76561197968459473" ],
   "logs": {
     "dateFormat": "DD.MM.YYYY HH:mm:ss",
@@ -66,6 +68,8 @@ An average configuration file could look like this:
 ```
 
 **username, password, displayName** - these are pretty clear
+
+**state** - initial online state will be set to "Looking to Trade"
 
 **admins** - there are 2 admins
 
