@@ -7,6 +7,7 @@ Default configuration file in this repo (sample.config.json) looks like this:
   "username": "",
   "password": "",
   "displayName": "",
+  "state": "online",
   "admins": [ "" ],
   "logs": {
     "dateFormat": "YYYY-MM-DD HH:mm:ss",
@@ -26,12 +27,16 @@ Option | Type | Description | Possible choice (* marks any)
 username | `string` | Steam account username | *
 password | `string` | Steam account password | *
 displayName | `string` | Name that will be used | *
+state | `string` | Initial online state | [Note #1]
 admins | `Array.<string>` | Array of 64 bit Steam IDs | *
 logs | `Object` | Settings for logger | *
 dateFormat | `string` | Date format string | *
 consoleLevel | `string` | Logging level of console | `debug`, `info`, `warn`, `error`
 fileLevel | `string` | Logging level of file | `debug`, `info`, `warn`, `error`
 plugins | `Object` | Plugins to be loaded | *
+
+**Notes:**
+[1] Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46). Vapor is fairly flexible when dealing with this value, therefore it's not case sensitive nor does it have to be complete, e.g. "trade" is translated to "Looking to Trade". The value shouldn't contain any spaces though.
 
 ## Example
 
