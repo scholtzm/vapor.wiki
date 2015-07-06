@@ -2,7 +2,7 @@
 
 **General:**
 - [Installation](Installation)
-- [Configruation](Configuration)
+- [Configuration](Configuration)
 - [Advanced usage](Advanced-usage)
 
 **Plugins:**
