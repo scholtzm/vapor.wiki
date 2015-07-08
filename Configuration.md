@@ -37,7 +37,7 @@ plugins | `Object` | Plugins to be loaded | *
 
 **Notes:**
 
-1. Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46).
+1. String values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46).
 
 ## Example
 
@@ -48,7 +48,7 @@ An average configuration file could look like this:
   "username": "MyUsername",
   "password": "MyPassword",
   "displayName": "Vapor Bot",
-  "state": "lookingtotrade",
+  "state": "LookingToTrade",
   "admins": [ "76561197960435530", "76561197968459473" ],
   "logs": {
     "dateFormat": "DD.MM.YYYY HH:mm:ss",
