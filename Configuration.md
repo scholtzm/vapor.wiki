@@ -37,7 +37,7 @@ plugins | `Object` | Plugins to be loaded | *
 
 **Notes:**
 
-1. Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46). Vapor is fairly flexible when dealing with this value, therefore it's not case sensitive nor does it have to be complete, e.g. "trade" is translated to "Looking to Trade". The value shouldn't contain any spaces though.
+1. Values come from [EPersonaState enum](https://github.com/SteamRE/SteamKit/blob/master/Resources/SteamLanguage/enums.steamd#L34-L46).
 
 ## Example
 
