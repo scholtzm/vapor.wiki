@@ -42,4 +42,4 @@ You can run your bot like this:
 VAPOR_USER=username VAPOR_PASS=password node index.js
 ```
 
-Replace username and password with actual valid values.
+Replace `username` and `password` with actual valid values.
