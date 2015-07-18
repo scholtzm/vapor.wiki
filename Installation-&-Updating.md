@@ -42,6 +42,16 @@ node index.js
 
 Follow the on-screen instructions. You will most likely have to enter the SteamGuard auth code if you are logging in for the first time. Vapor will automatically save the sentry file which will be used the next time you log in.
 
+Updating using git is extremely simple. Just run:
+
+```sh
+cd vapor
+git pull
+npm install
+```
+
+If you installed by downloading ZIP file, simply download the latest version and copy over `data` folder and config file(s) from your previous installation.
+
 ## TL;DR version for power users
 
 ```sh
@@ -49,11 +59,19 @@ git clone https://github.com/scholtzm/vapor.git
 cd vapor
 npm install
 cp sample.config.json config.json
-subl config.json
+vim config.json
 ```
 
 Edit the values according to [Configuration guide](../Configuration) in this wiki.
 
 ```sh
 node index.js
+```
+
+To update, run these commands once in a while:
+
+```sh
+cd vapor
+git pull
+npm install
 ```
