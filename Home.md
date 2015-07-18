@@ -1,7 +1,7 @@
 ## Welcome to the Vapor wiki!
 
 **General:**
-- [Installation](Installation)
+- [Installation](Installation-&-Updating)
 - [Configuration](Configuration)
 - [Advanced usage](Advanced-usage)
 
