@@ -8,7 +8,7 @@ There are two types of plugins:
 
 *Built-in plugins* are part of this repo, they are universal, very short and provide only very simple functionality - something that doesn't necessarily need to be external.
 
-The list of built-in plugins including their descriptions can be found in [docs/BUILT-IN-PLUGINS.md](../../blob/master/docs/BUILT-IN-PLUGINS.md).
+The list of built-in plugins including their descriptions can be found in [docs/BUILT-IN-PLUGINS.md](../blob/master/docs/BUILT-IN-PLUGINS.md).
 
 *External plugins* provide advanced functionality - friends list management, trade offer management, website interaction. These may or may not be specific to your own needs but they are certainly large enough to be separate from this repo.
 
@@ -42,7 +42,7 @@ Vapor emits events and any plugin can register appropriate callback function.
 
 Event | Data | Description
 ----- | ---- | -----------
-cookies | cookies | Cookies provided by the node-steam's [webLogOn](https://github.com/seishun/node-steam#weblogoncallback) method. This method is called automatically by Vapor after successful login.
+cookies | cookies | Array of cookies provided by Steam's `ISteamUserAuth/AuthenticateUser/v1` web API method. This method is called automatically by Vapor after successful login. This functionality was previously provided by node-steam's `webLogOn` method.
 
 #### steam & handlers
 
@@ -50,9 +50,9 @@ Active Steam client and handlers also emits events. These are described in [node
 
 #### plugin
 
-Any plugin may emit their own events. This is done using the [API.emitEvent(event, data)](../../blob/master/docs/API.md#apiemiteventevent-data) method.
+Any plugin may emit their own events. This is done using the [API.emitEvent(event, data)](../blob/master/docs/API.md#apiemiteventevent-data) method.
 
-Other plugins may listen to these events using the [API.registerHandler(options, callback)](../../blob/master/docs/API.md#apiregisterhandleroptions-callback) method.
+Other plugins may listen to these events using the [API.registerHandler(options, callback)](../blob/master/docs/API.md#apiregisterhandleroptions-callback) method.
 
 This is especially useful if you want to write two or more plugins which have to be coordinated.
 
