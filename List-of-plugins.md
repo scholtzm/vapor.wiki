@@ -1,6 +1,6 @@
 ## Built-in plugins
 
-The list of built-in plugins including their descriptions can be found in [docs/BUILT-IN-PLUGINS.md](../../blob/master/docs/BUILT-IN-PLUGINS.md).
+The list of built-in plugins including their descriptions can be found in [docs/BUILT-IN-PLUGINS.md](../blob/master/docs/BUILT-IN-PLUGINS.md).
 
 ## External plugins
 
