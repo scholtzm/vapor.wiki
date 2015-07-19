@@ -30,9 +30,10 @@ Latest API docs can be found in the [docs/API.md](../blob/master/docs/API.md) fi
 
 ## Events
 
-There are 3 event emitters in Vapor:
+There are several event emitters in Vapor:
 - `vapor` - active Vapor instance
-- `steam` - active Steam client
+- `client` - active Steam client
+- `steamUser`, `steamFriends`, `steamTrading`, `steamGameCoordinator` - active Steam handlers
 - `plugin` - custom plugin
 
 #### vapor
@@ -43,9 +44,9 @@ Event | Data | Description
 ----- | ---- | -----------
 cookies | cookies | Cookies provided by the node-steam's [webLogOn](https://github.com/seishun/node-steam#weblogoncallback) method. This method is called automatically by Vapor after successful login.
 
-#### steam
+#### steam & handlers
 
-Active Steam client also emits events. These are described in [node-steam's README file](https://github.com/seishun/node-steam#events).
+Active Steam client and handlers also emits events. These are described in [node-steam's README file](https://github.com/seishun/node-steam/blob/master/README.md).
 
 #### plugin
 
