@@ -23,7 +23,7 @@ Alternatively, you can download the ZIP file from [vapor-storehouse repo](https:
 
 ## Configuration
 
-It's time to edit the `config.json`. Open it in your favourite text editor and edit it according to [Configuration guide](../Configuration).
+It's time to edit the `config.json`. Open it in your favourite text editor and edit it according to [Configuration guide](Configuration).
 
 It's important to load couple plugins:
 
