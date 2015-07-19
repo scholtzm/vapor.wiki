@@ -32,7 +32,7 @@ Alternatively, you can download this [ZIP file](https://github.com/scholtzm/vapo
 npm install
 ```
 
-Make a copy of "sample.config.json" and rename it to "config.json". Edit the values according to [Configuration guide](../Configuration) in this wiki.
+Make a copy of "sample.config.json" and rename it to "config.json". Edit the values according to [Configuration guide](Configuration) in this wiki.
 
 Run the bot:
 
@@ -62,7 +62,7 @@ cp sample.config.json config.json
 vim config.json
 ```
 
-Edit the values according to [Configuration guide](../Configuration) in this wiki.
+Edit the values according to [Configuration guide](Configuration) in this wiki.
 
 ```sh
 node index.js
