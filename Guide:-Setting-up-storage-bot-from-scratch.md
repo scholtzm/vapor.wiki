@@ -1,4 +1,4 @@
-Before starting this guide, you should be familiar with [Installation](../Installation) and [Configuration](../Configuration)
+Before starting this guide, you should be familiar with [Installation](Installation) and [Configuration](Configuration)
 
 The goal of this guide is to setup a simple personal storage bot which will accept trade offers only from admins and no one else. It also shows you how to setup simple bot from existing plugins without doing any actual programming.
 
