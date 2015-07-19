@@ -10,16 +10,16 @@ Let's look at this simple example:
 // We will export anonymous function which accepts single argument
 module.exports = function(VaporAPI) {
 
-    // Get active Steam client instance
-    var client = VaporAPI.getClient();
+    // Get active SteamFriends handler instance
+    var steamFriends = VaporAPI.getHandler('steamFriends');
 
     // Get Steam - for the chat enum
     var Steam = VaporAPI.getSteam();
 
     // Register handler for the 'friendMsg' event
     VaporAPI.registerHandler({
-            emitter: 'steam',  // This event is emitted by 'steam'
-            event: 'friendMsg' // Event name is 'friendMsg'
+            emitter: 'steamFriends',  // This event is emitted by 'steamFriends'
+            event: 'friendMsg'        // Event name is 'friendMsg'
         },
 
         // This function will be executed every time the 'friendMsg' event fires
@@ -29,7 +29,7 @@ module.exports = function(VaporAPI) {
             if(type === Steam.EChatEntryType.ChatMsg) {
 
                 // We use the client instance to send the 'Hello World!' message back to the user
-                client.sendMessage(user, "Hello World!");
+                steamFriends.sendMessage(user, "Hello World!");
             }
         }
     );
@@ -110,7 +110,7 @@ OK, let's add some code to our `index.js`:
 ```js
 module.exports = function(VaporAPI) {
 
-    var client = VaporAPI.getClient();
+    var steamFriends = VaporAPI.getHandler('steamFriends');
     var Steam = VaporAPI.getSteam();
     var config = VaporAPI.getConfig();
     var log = VaporAPI.getLogger();
@@ -120,12 +120,12 @@ module.exports = function(VaporAPI) {
     var action = config.action || "warning"
 
     VaporAPI.registerHandler({
-            emitter: 'steam',
+            emitter: 'steamFriends',
             event: 'friendMsg'
         },
         function(user, message, type) {
             if(type === Steam.EChatEntryType.ChatMsg) {
-              // Add code which will process the 'message'
+                // Add code which will process the 'message'
             }
         }
     );
@@ -156,7 +156,7 @@ function containsSwearWord(text, wordList) {
 
 module.exports = function(VaporAPI) {
 
-    var client = VaporAPI.getClient();
+    var steamFriends = VaporAPI.getHandler('steamFriends');
     var Steam = VaporAPI.getSteam();
     var config = VaporAPI.getConfig();
     var log = VaporAPI.getLogger();
@@ -166,7 +166,7 @@ module.exports = function(VaporAPI) {
     var action = config.action || "warning"
 
     VaporAPI.registerHandler({
-            emitter: 'steam',
+            emitter: 'steamFriends',
             event: 'friendMsg'
         },
         function(user, message, type) {
@@ -179,9 +179,9 @@ module.exports = function(VaporAPI) {
 
                 if(containsSwearWord(message, words)) {
                     if(action == "warning") {
-                        client.sendMessage(user, "Please, do not use swear words.");
+                        steamFriends.sendMessage(user, "Please, do not use swear words.");
                     } else if(action == "kick") {
-                        client.removeFriend(user);
+                        steamFriends.removeFriend(user);
                         log.warn("User with SteamID " + user + " was removed for swearing!");
                     } else {
                         log.error("Unknown action: " + action);
@@ -215,4 +215,4 @@ You'll also have to modify your `config.json` and add "vapor-guide":
 }
 ```
 
-And that is all folks. Start your bot and start swearing. :smile:
+And that is all folks. Launch your bot and start swearing. :smile:
