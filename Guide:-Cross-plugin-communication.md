@@ -40,4 +40,6 @@ module.exports = function(VaporAPI) {
 };
 ```
 
-This example is slightly impractical. In reality, `example-responder` could simply listen to `friendMsg` the same way `example-emitter` does. The real usage comes from complex plugins where one plugin handles trade offers and another one logs them to your own database.
+This example is slightly impractical. In reality, `example-responder` could simply listen to `friendMsg` the same way `example-emitter` does.
+
+The real usage comes from complex plugins, e.g. where one plugin handles trade offers and another one logs them to your own database.
