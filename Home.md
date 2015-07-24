@@ -12,6 +12,7 @@
 **Guides:**
 - [Making a simple external plugin](../wiki/Guide:-Making-a-simple-external-plugin)
 - [Setting up storage bot from scratch](../wiki/Guide:-Setting-up-storage-bot-from-scratch)
+- [Communication across multiple plugins](../wiki/Guide:-Communication-across-multiple-plugins)
 
 **Quick links:**
 - [Vapor API Cheat Sheet](../blob/master/docs/API.md)
