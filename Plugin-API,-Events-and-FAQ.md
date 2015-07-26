@@ -57,6 +57,8 @@ Other plugins may listen to these events using the [API.registerHandler(options,
 
 This is especially useful if you want to write two or more plugins which have to be coordinated.
 
+An example of this functionality is provided in [Guide: Communication across multiple plugins](../wiki/Guide:-Communication-across-multiple-plugins)
+
 ## FAQ
 
 #### Should my code be Vapor plugin or a regular node.js module?
