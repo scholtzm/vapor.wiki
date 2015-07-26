@@ -112,7 +112,7 @@ module.exports = function(VaporAPI) {
 
     var steamFriends = VaporAPI.getHandler('steamFriends');
     var Steam = VaporAPI.getSteam();
-    var config = VaporAPI.getConfig();
+    var config = VaporAPI.getConfig().plugins[VaporAPI.pluginName];
     var log = VaporAPI.getLogger();
     var utils = VaporAPI.getUtils();
 
@@ -136,7 +136,8 @@ module.exports = function(VaporAPI) {
 At this point, the code should be fairly self-explanatory.
 
 There are 3 new method calls:
-- `getConfig()` - returns plugin's config object
+- `getConfig()` - returns Vapor's config object
+  - `getConfig().plugins[VaporAPI.pluginName]` - returns plugin-specific config object
 - `getLogger()` - returns Vapor logger
 - `getUtils()` - returns instance of Utils class
 
@@ -158,7 +159,7 @@ module.exports = function(VaporAPI) {
 
     var steamFriends = VaporAPI.getHandler('steamFriends');
     var Steam = VaporAPI.getSteam();
-    var config = VaporAPI.getConfig();
+    var config = VaporAPI.getConfig().plugins[VaporAPI.pluginName];
     var log = VaporAPI.getLogger();
     var utils = VaporAPI.getUtils();
 
@@ -178,9 +179,9 @@ module.exports = function(VaporAPI) {
                 }
 
                 if(containsSwearWord(message, words)) {
-                    if(action == "warning") {
+                    if(action === "warning") {
                         steamFriends.sendMessage(user, "Please, do not use swear words.");
-                    } else if(action == "kick") {
+                    } else if(action === "kick") {
                         steamFriends.removeFriend(user);
                         log.warn("User with SteamID " + user + " was removed for swearing!");
                     } else {
