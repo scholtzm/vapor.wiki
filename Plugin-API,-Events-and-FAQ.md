@@ -38,12 +38,7 @@ There are several event emitters in Vapor:
 
 #### vapor
 
-Vapor emits events and any plugin can register appropriate callback function.
-
-Event | Data | Description
------ | ---- | -----------
-cookies | cookies | Array of cookies provided by Steam's `ISteamUserAuth/AuthenticateUser/v1` web API method. This method is called automatically by Vapor after successful login. This functionality was previously provided by node-steam's `webLogOn` method.
-ready | - | Vapor has completely logged into Steam network.
+Internal Vapor events are documented in [docs/EVENTS.md](../blob/master/docs/EVENTS.md)
 
 #### steam & handlers
 
