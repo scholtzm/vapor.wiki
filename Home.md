@@ -1,7 +1,5 @@
 ## Welcome to the Vapor wiki!
 
-### Wiki is currently outdated and under re-construction.
-
 **Plugins:**
 - [Plugin API, Events and FAQ](Plugin-API,-Events-and-FAQ)
 - [List of plugins](List-of-plugins)
