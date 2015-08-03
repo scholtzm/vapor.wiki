@@ -15,6 +15,7 @@
 - [Communication across multiple plugins](../wiki/Guide:-Communication-across-multiple-plugins)
 
 **Quick links:**
+- [Vapor Cheat Sheet](../blob/master/docs/VAPOR.md)
 - [API Cheat Sheet](../blob/master/docs/API.md)
 - [List of built-in plugins](../blob/master/docs/BUILT-IN-PLUGINS.md)
 - [List of Vapor's internal events](../blob/master/docs/EVENTS.md)
