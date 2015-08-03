@@ -46,7 +46,7 @@ Active Steam client and handlers also emits events. These are described in [node
 
 #### plugin
 
-Any plugin may emit their own events. This is done using the [API.emitEvent(event, ...args)](../blob/master/docs/API.md#apiemiteventevent-data) method.
+Any plugin may emit their own events. This is done using the [API.emitEvent(event, ...args)](../blob/master/docs/API.md#API+emitEvent) method.
 
 Other plugins may listen to these events using the [API.registerHandler(options, callback)](../blob/master/docs/API.md#apiregisterhandleroptions-callback) method.
 
