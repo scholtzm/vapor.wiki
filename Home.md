@@ -1,5 +1,7 @@
 ## Welcome to the Vapor wiki!
 
+### Wiki is currently outdated and under re-construction.
+
 **General:**
 - [Installation & Updating](Installation-&-Updating)
 - [Configuration](Configuration)
