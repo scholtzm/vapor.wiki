@@ -2,6 +2,7 @@
 
 **Plugins:**
 - [Plugin API, Events and FAQ](Plugin-API,-Events-and-FAQ)
+- [Plugin format explained](Plugin-format-explained)
 - [List of plugins](List-of-plugins)
 
 **Examples:**
