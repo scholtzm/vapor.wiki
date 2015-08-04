@@ -50,3 +50,6 @@ bot.use({
 ```
 
 For short plugins, this will work just fine but eventually you will probably want to decompose your code.
+
+And of course, don't forget to checkout [examples](../blob/master/examples) provided directly in the repo.
+
