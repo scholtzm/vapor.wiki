@@ -40,9 +40,15 @@ There are several event emitters in Vapor:
 
 Internal Vapor events are documented in [docs/EVENTS.md](../blob/master/docs/EVENTS.md)
 
-#### steam & handlers
+#### client & handlers
 
-Active Steam client and handlers also emits events. These are described in [node-steam's README file](https://github.com/seishun/node-steam/blob/master/README.md).
+Active Steam client and handlers also emits events. These are described in [node-steam's repository](https://github.com/seishun/node-steam/).
+
+* [`client` events](https://github.com/seishun/node-steam/blob/master/README.md#events)
+* [`steamUser` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/user#events)
+* [`steamFriends` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/friends#events)
+* [`steamTrading` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/trading#events)
+* [`steamGameCoordinator` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/game_coordinator#events)
 
 #### plugin
 
