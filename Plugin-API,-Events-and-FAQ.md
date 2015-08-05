@@ -36,11 +36,13 @@ There are several event emitters in Vapor:
 - `steamUser`, `steamFriends`, `steamTrading`, `steamGameCoordinator` - active Steam handlers
 - `plugin` - custom plugin
 
-#### vapor
+To register a callback for the any of the events, use the [API.registerHandler(options, callback)](../blob/master/docs/API.md#apiregisterhandleroptions-callback) method.
+
+#### `vapor`
 
 Internal Vapor events are documented in [docs/EVENTS.md](../blob/master/docs/EVENTS.md)
 
-#### client & handlers
+#### `client`, `steamUser`, `steamFriends`, `steamTrading` & `steamGameCoordinator`
 
 Active Steam client and handlers also emits events. These are described in [node-steam's repository](https://github.com/seishun/node-steam/).
 
@@ -50,7 +52,7 @@ Active Steam client and handlers also emits events. These are described in [node
 * [`steamTrading` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/trading#events)
 * [`steamGameCoordinator` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/game_coordinator#events)
 
-#### plugin
+#### `plugin`
 
 Any plugin may emit their own events. This is done using the [API.emitEvent(event, ...args)](../blob/master/docs/API.md#API+emitEvent) method.
 
