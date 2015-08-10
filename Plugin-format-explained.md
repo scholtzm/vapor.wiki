@@ -1,6 +1,6 @@
 # Introduction
 
-Vapor plugins are simple JavaScript objects with 2 properties:
+Vapor plugins are plain JavaScript objects with 2 properties:
 
 * "name" (`string`) - unique identifier
 * "plugin" (`function`) - the main plugin function
