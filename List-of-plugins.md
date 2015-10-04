@@ -14,4 +14,5 @@ Name | Description
 [vapor-friendslist](https://github.com/scholtzm/vapor-friendslist) | Automatically manages bot's Steam friends list using a simple queue system.
 [vapor-idler](https://github.com/scholtzm/vapor-idler) | Allows to idle in one or multiple games.
 [vapor-storehouse](https://github.com/scholtzm/vapor-storehouse) | Automatically accepts any trade offer coming from an admin.
-[vapor-verify-email](https://github.com/roflmuffin/vapor-verify-email) | Automatically enables SteamGuard and as a result, verifies email.
+[vapor-verify-email*](https://github.com/roflmuffin/vapor-verify-email) | Automatically enables SteamGuard and as a result, verifies email.
+[vapor-winston-logger](https://github.com/scholtzm/vapor-winston-logger) | Vapor plugin which provides Winston-based logger for all message events.
