@@ -33,7 +33,7 @@ Latest API docs can be found in the [docs/API.md](../blob/master/docs/API.md) fi
 There are several event emitters in Vapor:
 - `vapor` - active Vapor instance
 - `client` - active Steam client
-- `steamUser`, `steamFriends`, `steamTrading`, `steamGameCoordinator` - active Steam handlers
+- `steamUser`, `steamFriends`, `steamTrading` - active Steam handlers
 - `plugin` - custom plugin
 
 To register a callback for the any of the events, use the [API.registerHandler(options, callback)](../blob/master/docs/API.md#apiregisterhandleroptions-callback) method.
@@ -42,7 +42,7 @@ To register a callback for the any of the events, use the [API.registerHandler(o
 
 Internal Vapor events are documented in [docs/EVENTS.md](../blob/master/docs/EVENTS.md)
 
-#### `client`, `steamUser`, `steamFriends`, `steamTrading` & `steamGameCoordinator`
+#### `client`, `steamUser`, `steamFriends` & `steamTrading`
 
 Active Steam client and handlers also emits events. These are described in [node-steam's repository](https://github.com/seishun/node-steam/).
 
@@ -50,7 +50,6 @@ Active Steam client and handlers also emits events. These are described in [node
 * [`steamUser` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/user#events)
 * [`steamFriends` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/friends#events)
 * [`steamTrading` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/trading#events)
-* [`steamGameCoordinator` events](https://github.com/seishun/node-steam/tree/master/lib/handlers/game_coordinator#events)
 
 #### `plugin`
 
