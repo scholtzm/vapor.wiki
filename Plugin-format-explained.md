@@ -14,17 +14,17 @@ _**my-plugin.js**_
 exports.name = 'my-plugin';
 
 exports.plugin = function(VaporAPI) {
-    // Do something...
+  // Do something...
 }
 ```
 
 _**another-plugin.js**_
 ```js
 module.exports = {
-    name: 'another-plugin',
-    plugin: function(VaporAPI) {
-        // Do something...
-    }
+  name: 'another-plugin',
+  plugin: function(VaporAPI) {
+    // Do something...
+  }
 }
 ```
 
@@ -44,8 +44,8 @@ You can also define the plugin as anonymous object:
 
 ```js
 bot.use({
-    name: 'anonymous',
-    plugin: function(VaporAPI) { /* Do something... */ }
+  name: 'anonymous',
+  plugin: function(VaporAPI) { /* Do something... */ }
 });
 ```
 
